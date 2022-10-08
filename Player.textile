@@ -1,15 +1,12 @@
 プレイヤーのモデル
 変更方法
 マテリアルを変更する事によって変更する
-https://github.com/Onka10/3ColorsRunGame/blob/main/Assets/Player/PlayerB.mat
-
 
 ダッシュエフェクト
 変更方法
 それぞれ３色のプレファブの中からプレイヤーと同じ色を表示し、それ以外は非表示にする
 備考
 particleはコードで書かなくとも自動で再生される
-
 
 死亡エフェクト
 変更方法

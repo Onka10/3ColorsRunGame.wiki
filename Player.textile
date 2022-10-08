@@ -3,6 +3,7 @@
 マテリアルを変更する事によって色を変える
 ・変更するモデル
 Assets/Player/Player
+//meshまで聞きたいです
 ・変更するマテリアル
 ピンク色：Assets/Player/PlayerR
 黄色　　：Assets/Player/PlayerG

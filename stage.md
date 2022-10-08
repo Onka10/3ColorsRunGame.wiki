@@ -11,9 +11,11 @@ Assets/Stage/Block
 
 ・状態の変更方法
 マテリアルを変える
+
 ・変更するモデル
 利用しているMeshはUnityのデフォルトのモデルです。
 （3DObjectのCube）
+
 ・変更するマテリアル
 ピンク色
 プレイヤーと同一色：Assets/Stage/Block/BlockChoiceR　プレイヤーと違う色：Assets/Stage/Block/BlockBaseR

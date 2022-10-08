@@ -44,3 +44,4 @@ Transformはモデルと同様にコードから変更可能です。
 Assets/Stage/GetCoinEffect/GetCoinEffect
 備考
 particleはコードで書かなくとも自動で再生される
+//結局エフェクトはインスタンスする必要がありますか？

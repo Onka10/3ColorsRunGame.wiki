@@ -1,1 +1,11 @@
-仕様
+花火
+Assets/Background/Firework/Firework
+クリア時に背景に表示する
+
+ステージ背景
+/Assets/Background/BackGround
+プレファブ化されているのはマテリアルのみ
+
+ビル群は３DobjectのCube
+ビル群の後ろの環境光は３DObjectのPlane
+に上記のマテリアルを適用することで表現する

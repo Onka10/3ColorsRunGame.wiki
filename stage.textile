@@ -41,7 +41,7 @@ Transformはモデルと同様にコードから変更可能です。
 
 コイン入手エフェクト
 プレイヤーがコインobjectに当たった時に、コインobjectを消してコイン入手エフェクトを表示する。
-Assets/Stage/GetCoinEffect/GetCoinEffect
+Assets/Stage/Coin/GetCoinEffect/GetCoinEffect
 備考
 particleはコードで書かなくとも自動で再生される
 //結局エフェクトはインスタンスする必要がありますか？
